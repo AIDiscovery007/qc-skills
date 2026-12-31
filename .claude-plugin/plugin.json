@@ -7,6 +7,8 @@
     "./skills/published/qc-alchemy",
     "./skills/incubating/qc-expert-casting",
     "./skills/published/qc-motion-design",
-    "./skills/incubating/bdd-agents-handoff"
+    "./skills/incubating/bdd-agents-handoff",
+    "./skills/published/heuristic-learning",
+    "./skills/published/extract-taste"
   ]
 }

@@ -90,6 +90,8 @@
 ```bash
 npx skills add https://github.com/AIDiscovery007/qc-skills --skill qc-alchemy
 npx skills add https://github.com/AIDiscovery007/qc-skills --skill qc-motion-design
+npx skills add https://github.com/AIDiscovery007/qc-skills --skill heuristic-learning
+npx skills add https://github.com/AIDiscovery007/qc-skills --skill extract-taste
 ```
 
 其他技能只需替换 `--skill` 后的名称，见下方目录。
@@ -114,6 +116,8 @@ npx skills add https://github.com/AIDiscovery007/qc-skills --all
 | :--- | :--- |
 | [qc-alchemy](skills/published/qc-alchemy/SKILL.md) | 参考图逆向、视觉风格提炼与主体适配 / Reference-driven visual recreation |
 | [qc-motion-design](skills/published/qc-motion-design/SKILL.md) | 组件交互动效设计、实现与审查 / Frontend interaction motion · [Motion cases](examples/motion-cases/) |
+| [extract-taste](skills/published/extract-taste/SKILL.md) | 将网站、图片或视频的视觉风格还原为可编辑的代码画布 / Build an editable style canvas from visual references · 原作者 [Julien Thibeaut (@ibelick)](https://github.com/ibelick/skills/tree/main/skills/extract-taste) · [MIT](skills/published/extract-taste/LICENSE) |
+| [heuristic-learning](skills/published/heuristic-learning/SKILL.md) | 用评分器和对照实验反复改进方案，验证效果并删减冗余 / Improve and simplify a strategy through measured experiments |
 | [qc-image-series](skills/published/qc-image-series/SKILL.md) | 封面、轮播与系列图片的一致提示词 / Consistent image-series prompts |
 | [qc-essence](skills/published/qc-essence/SKILL.md) | 提炼问题、文章与方案的关键本质 / Distill the decisive essence |
 | [qc-skills-setup](skills/published/qc-skills-setup/SKILL.md) | 将 AGENTS.md 桥接到 Claude 风格的指令 / Agent instruction compatibility |

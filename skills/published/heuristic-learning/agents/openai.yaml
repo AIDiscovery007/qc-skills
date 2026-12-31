@@ -1,0 +1,4 @@
+interface:
+  display_name: "Heuristic Learning · 启发式自迭代"
+  short_description: "为项目设计评分器，用反例改进策略，以对照实验验证收益和删减冗余"
+  default_prompt: "用 $heuristic-learning 优化这个项目，按实际目标设计评分器，实测改进并验证哪些代码或规则可以删掉。"
